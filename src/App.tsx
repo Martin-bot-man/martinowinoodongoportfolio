@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { CvHeader, ExperienceList, JournalList, NotesList, ProjectGrid, RecommendationForm, TagSidebar, TerminalShell } from './components/CvComponents'
+import { CvHeader, ExperienceList, JournalList, NotesList, ProjectGrid, TagSidebar, TerminalShell } from './components/CvComponents'
 import type { CvTag } from './data/cvData'
 
 export default function App(){
@@ -38,7 +38,6 @@ export default function App(){
       <main><ExperienceList active={active}/><ProjectGrid active={active}/><JournalList active={active}/><NotesList active={active}/></main>
       <TagSidebar active={active} setActive={setActive}/>
     </div>
-    <RecommendationForm/>
     <footer><span>martinowino.cv / 2027</span><a href="#top">↑ back to top</a><span>Made in Nairobi · updated Jan 2027</span></footer>
     <TerminalShell open={open} setOpen={setOpen}/>
   </div>
