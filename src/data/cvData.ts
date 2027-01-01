@@ -16,7 +16,7 @@ export const cvData = {
     name: 'Martin Owino',
     headline: 'Technologist & Operations Leader',
     roleHeadline: 'I keep complex financial operations moving — and understand the code underneath.',
-    summary: 'I lead bank operations, diagnose broken customer journeys, and bring enough software and cloud fluency to speak with engineering without guessing. My edge is translating frontline reality into safer controls, clearer product decisions, and more reliable digital experiences.',
+    summary: 'I lead bank operations, diagnose broken customer journeys, and bring enough software and cloud fluency to speak with engineering without guessing. My edge is translating frontline reality into safer controls, clearer product decisions, and more reliable digital experiences — with a practical view of where AI can help banking and where human judgment must remain in control.',
     location: 'Nairobi, Kenya',
     availability: 'Open to EMEA · Fintech Operations · Product Operations · Digital Banking',
     email: 'martinodongo821@gmail.com',
@@ -90,6 +90,7 @@ export const cvData = {
     {id:'n1',date:'From the field',title:'Zero attrition was not luck',summary:'The 300-person team stayed because we removed bottlenecks quickly, kept protocols clear, and stayed close to the work. That is what scaling looked like on the ground.',tags:['leadership','operations']},
     {id:'n2',date:'At the counter',title:'AML/KYC and customer experience are the same conversation',summary:'A control only works if the frontline team and customer understand the next safe step. I have seen good controls fail when the process was unclear.',tags:['risk','customer','operations']},
     {id:'n3',date:'What I shipped',title:'Gather taught me to finish a product, not just build one',summary:'The live store forced me to connect customer intent, product scope, code, launch, and the reality of a real customer-facing product.',tags:['engineering','product','digital']},
+    {id:'n4',date:'AI in banking',title:'AI is useful when it improves a decision, not when it only sounds intelligent',summary:'In banking, the best AI use cases are narrow: explain a customer issue, detect unusual activity, summarize an interaction, or route a case. Every high-risk outcome still needs auditability, human escalation, data protection, and a clear reason for the decision.',tags:['risk','product','customer','engineering','digital']},
   ] as Note[],
   journal: [
     {
@@ -111,6 +112,11 @@ export const cvData = {
       id:'journal-4', date:'2026-12-12', title:'A live product changes how you think about software',
       excerpt:'Launching Gather made the gap between an idea, customer intent, code, and real-world delivery impossible to ignore.',
       tags:['engineering','product','digital'],
+    },
+    {
+      id:'journal-5', date:'2027-01-01', title:'AI in banking and fintech: useful where controls, data, and human judgment meet',
+      excerpt:'AI can improve customer support, fraud triage, document review, personalisation, and operational summaries. It becomes dangerous when a bank treats confidence as accuracy. The useful model is AI-assisted, human-accountable: explain the reason, preserve an audit trail, protect customer data, and escalate uncertain or high-risk cases to a person.',
+      tags:['risk','product','customer','engineering','digital'],
     },
   ] as JournalEntry[],
   competencies: {

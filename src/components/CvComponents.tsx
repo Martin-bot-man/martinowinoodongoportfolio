@@ -132,7 +132,7 @@ export function TerminalShell({open,setOpen}:{open:boolean;setOpen:(v:boolean)=>
     else if(cmd==='experience --summary')setOutput('Acting Head Teller at I&M Bank; Operations Officer at I&M Bank; 300-person field team leader at APHRC; field interviewer; contact center agent.')
     else if(cmd==='stack')setOutput('Operations: AML/KYC, vault governance, reconciliation, audit controls. Product: journey diagnosis, digital adoption, retention. Tech: software development, cloud, CAPI/SurveyCTO/REDCap.')
     else if(cmd==='projects')setOutput('Gather — live custom-print studio. Branch Journey Diagnostic — operating lens for customer friction and back-office failure.')
-    else if(cmd==='journal')setOutput('Journal: short notable entries on operations, controls, leadership, product, and live software delivery.')
+    else if(cmd==='journal')setOutput('Journal: notable entries on operations, controls, leadership, product, live software delivery, and practical AI in banking.')
     else if(cmd==='contact')setOutput(`${cvData.person.email} · ${cvData.person.phone} · Nairobi / EMEA`)
     else if(cmd==='theme')setOutput('Use the Dark/Light toggle in the top bar.')
     else if(cmd.startsWith('open ')){const section=cmd.slice(5);const id=['about','experience','projects','journal','notes','contact'].includes(section)?section:'about';document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setOutput(`Opened ${id}.`)}
