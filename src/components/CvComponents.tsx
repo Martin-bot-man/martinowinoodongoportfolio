@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import type { FormEvent } from 'react'
 import { ChevronDown, Copy, ExternalLink, Github, Linkedin, Mail, Moon, Printer, Search, Sun, Terminal } from 'lucide-react'
 import { cvData, tagLabels, type CvTag } from '../data/cvData'
 
@@ -21,14 +22,14 @@ export function CvHeader({dark,setDark}:{dark:boolean;setDark:(v:boolean)=>void}
       <a href="#top" className="brand"><span className="brand-box">MO</span><strong>martinowino.cv</strong></a>
       <div className="prompt">~/cv <span>›</span></div>
       <nav className="topnav" aria-label="Primary">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#journal">Journal</a><a href="#notes">Notes</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#journal">Journal</a><a href="#notes">Notes</a><a href="#recommendations">Recommendations</a><a href="#contact">Contact</a>
       </nav>
       <div className="top-actions"><ThemeToggle dark={dark} setDark={setDark}/><button onClick={()=>window.print()} className="print-btn"><Printer size={15}/> <span>Print CV</span></button></div>
     </header>
     <section id="about" className="hero cv-grid terminal-reveal">
       <div className="portrait-frame">
         <img src={cvData.person.portrait} alt="Martin Owino" className="portrait"/>
-        <div className="portrait-meta"><span><i></i> open to the right role</span><span>Nairobi {nairobiTime} EAT</span></div>
+        <div className="portrait-meta"><span><i></i> open to fintech & digital banking roles</span><span>Nairobi {nairobiTime} EAT</span></div>
       </div>
       <div className="hero-main">
         <div className="eyebrow"><span>MARTIN OWINO / CV</span><span>updated Jan 2027</span></div>
@@ -139,6 +140,7 @@ export function TerminalShell({open,setOpen}:{open:boolean;setOpen:(v:boolean)=>
     else if(cmd==='clear')setOutput('Terminal cleared.')
     else setOutput(`Command not found: ${raw}. Type help.`)
   }
+
   const chips=['whoami','experience --summary','stack','contact']
   return <>
     <button className="terminal-fab" onClick={()=>setOpen(!open)} aria-label="Toggle terminal"><Terminal size={18}/><span>Terminal</span><kbd>/</kbd></button>
@@ -149,4 +151,31 @@ export function TerminalShell({open,setOpen}:{open:boolean;setOpen:(v:boolean)=>
       </div>
     </div>
   </>
+}
+
+export function RecommendationForm() {
+  const submit=(event:FormEvent<HTMLFormElement>)=>{
+    event.preventDefault()
+    const data=new FormData(event.currentTarget)
+    const name=String(data.get('name')||'A visitor')
+    const relationship=String(data.get('relationship')||'Professional contact')
+    const comment=String(data.get('comment')||'')
+    const subject=encodeURIComponent(`Recommendation for Martin Owino — ${name}`)
+    const body=encodeURIComponent(`Name: ${name}\nRelationship: ${relationship}\n\nComment:\n${comment}`)
+    window.location.href=`mailto:martinodongo821@gmail.com?subject=${subject}&body=${body}`
+  }
+  return <section id="recommendations" className="recommendations terminal-reveal">
+    <div className="recommendation-copy">
+      <div className="section-kicker">Recommendations / notes</div>
+      <h2>Leave a short note about working with me.</h2>
+      <p>People can send a private recommendation or comment by email. I review notes before deciding whether to add them publicly as a testimonial.</p>
+    </div>
+    <form className="recommendation-form" onSubmit={submit}>
+      <label>Your name<input name="name" required autoComplete="name" placeholder="Name"/></label>
+      <label>Relationship / role<input name="relationship" required placeholder="Manager, colleague, client…"/></label>
+      <label>Your comment<textarea name="comment" required rows={5} placeholder="What was it like working together?"/></label>
+      <button type="submit">Send private note <span>↗</span></button>
+      <small>Opens your email app. Nothing is posted publicly automatically.</small>
+    </form>
+  </section>
 }
