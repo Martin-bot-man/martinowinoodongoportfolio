@@ -26,8 +26,8 @@ export const cvData = {
     portrait: '/new-passport.jpeg',
   },
   proofDeck: [
-    {label:'TEAM SCALE',value:'29 people',detail:'Recruited, trained, and deployed across remote Kenya.'},
-    {label:'RETENTION',value:'Zero attrition',detail:'Maintained a 29-person field team through high-pressure operating conditions.'},
+    {label:'TEAM SCALE',value:'300 people',detail:'Recruited, trained, and deployed across remote Kenya.'},
+    {label:'RETENTION',value:'Zero attrition',detail:'Maintained a 300-person field team through high-pressure operating conditions.'},
     {label:'LIVE BUILD',value:'Gather',detail:'A custom-print studio built, launched, and live at beautifulgathertoday.store.'},
     {label:'CONTROL EDGE',value:'AML / KYC',detail:'Daily vault, reconciliation, approval, audit, and regulatory discipline.'},
   ],
@@ -51,8 +51,8 @@ export const cvData = {
     {
       id:'field-leader', role:'PMS Field Team Leader', organization:'African Population and Health Research Center', dates:'Jun — Jul 2023',
       location:'Turkana, West-Pokot & Trans-Nzoia, Kenya',
-      summary:'Scaled and led a 29-person multidisciplinary team across remote, resource-constrained environments.',
-      impacts:['Recruited, trained, and deployed 29 professionals across geographically split teams.','Maintained zero attrition and flawless data protocols by stepping into real-time operational bottlenecks.','Managed complex stakeholder friction and kept field work moving under high-pressure conditions.'],
+      summary:'Scaled and led a 300-person multidisciplinary team across remote, resource-constrained environments.',
+      impacts:['Recruited, trained, and deployed 300 professionals across geographically split teams.','Maintained zero attrition and flawless data protocols by stepping into real-time operational bottlenecks.','Managed complex stakeholder friction and kept field work moving under high-pressure conditions.'],
       technicalNotes:'Team scaling, field operations, stakeholder coordination, data protocol enforcement, real-time bottleneck resolution.',
       tags:['leadership','operations','data'],
     },
@@ -87,7 +87,7 @@ export const cvData = {
     },
   ] as Project[],
   notes: [
-    {id:'n1',date:'From the field',title:'Zero attrition was not luck',summary:'The 29-person team stayed because we removed bottlenecks quickly, kept protocols clear, and stayed close to the work. That is what scaling looked like on the ground.',tags:['leadership','operations']},
+    {id:'n1',date:'From the field',title:'Zero attrition was not luck',summary:'The 300-person team stayed because we removed bottlenecks quickly, kept protocols clear, and stayed close to the work. That is what scaling looked like on the ground.',tags:['leadership','operations']},
     {id:'n2',date:'At the counter',title:'AML/KYC and customer experience are the same conversation',summary:'A control only works if the frontline team and customer understand the next safe step. I have seen good controls fail when the process was unclear.',tags:['risk','customer','operations']},
     {id:'n3',date:'What I shipped',title:'Gather taught me to finish a product, not just build one',summary:'The live store forced me to connect customer intent, product scope, code, launch, and the reality of a real customer-facing product.',tags:['engineering','product','digital']},
   ] as Note[],
@@ -99,7 +99,7 @@ export const cvData = {
     },
     {
       id:'journal-2', date:'2026-12-28', title:'What zero attrition taught me about team scale',
-      excerpt:'A 29-person remote team stayed together when I removed bottlenecks quickly, kept protocols clear, and stayed close to the work.',
+      excerpt:'A 300-person remote team stayed together when I removed bottlenecks quickly, kept protocols clear, and stayed close to the work.',
       tags:['leadership','operations','data'],
     },
     {

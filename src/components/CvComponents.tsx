@@ -129,7 +129,7 @@ export function TerminalShell({open,setOpen}:{open:boolean;setOpen:(v:boolean)=>
     const cmd=raw.trim().toLowerCase();setCommand('')
     if(!cmd||cmd==='help')setOutput('Commands: whoami · experience --summary · stack · projects · journal · contact · theme · open <section> · clear')
     else if(cmd==='whoami')setOutput('Martin Owino — technologist, bank operations leader, and systems builder.')
-    else if(cmd==='experience --summary')setOutput('Acting Head Teller at I&M Bank; Operations Officer at I&M Bank; 29-person field team leader at APHRC; field interviewer; contact center agent.')
+    else if(cmd==='experience --summary')setOutput('Acting Head Teller at I&M Bank; Operations Officer at I&M Bank; 300-person field team leader at APHRC; field interviewer; contact center agent.')
     else if(cmd==='stack')setOutput('Operations: AML/KYC, vault governance, reconciliation, audit controls. Product: journey diagnosis, digital adoption, retention. Tech: software development, cloud, CAPI/SurveyCTO/REDCap.')
     else if(cmd==='projects')setOutput('Gather — live custom-print studio. Branch Journey Diagnostic — operating lens for customer friction and back-office failure.')
     else if(cmd==='journal')setOutput('Journal: short notable entries on operations, controls, leadership, product, and live software delivery.')
